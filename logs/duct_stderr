@@ -1,0 +1,52 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-22 14:32:49,028 [    INFO] Validating 20 files
+2026-12-22 14:33:00,694 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:33:00,841 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:33:00,867 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:33:00,978 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:33:01,009 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:33:01,151 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:33:01,648 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:33:01,705 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:33:02,297 [    INFO] [1/20] sub-MonkeyN-held-in-minival/sub-MonkeyN-held-in-minival_ses-2020-10-28-Run1_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:04,301 [    INFO] [2/20] sub-MonkeyN-held-in-calib/sub-MonkeyN-held-in-calib_ses-2020-10-27-Run1_behavior+ecephys.nwb: 6 issues
+2026-12-22 14:33:04,432 [    INFO] [3/20] sub-MonkeyN-held-in-calib/sub-MonkeyN-held-in-calib_ses-2020-10-20-Run1_behavior+ecephys.nwb: 6 issues
+2026-12-22 14:33:04,796 [    INFO] [4/20] sub-MonkeyN-held-in-calib/sub-MonkeyN-held-in-calib_ses-2020-10-28-Run1_behavior+ecephys.nwb: 6 issues
+2026-12-22 14:33:04,884 [    INFO] [5/20] sub-MonkeyN-held-in-calib/sub-MonkeyN-held-in-calib_ses-2020-10-27-Run2_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:05,242 [    INFO] [6/20] sub-MonkeyN-held-in-calib/sub-MonkeyN-held-in-calib_ses-2020-10-19-Run2_behavior+ecephys.nwb: 6 issues
+2026-12-22 14:33:05,639 [    INFO] [7/20] sub-MonkeyN-held-in-calib/sub-MonkeyN-held-in-calib_ses-2020-10-20-Run2_behavior+ecephys.nwb: 6 issues
+2026-12-22 14:33:05,680 [    INFO] [8/20] sub-MonkeyN-held-in-minival/sub-MonkeyN-held-in-minival_ses-2020-10-19-Run2_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:06,349 [    INFO] [9/20] sub-MonkeyN-held-in-calib/sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1_behavior+ecephys.nwb: 6 issues
+2026-12-22 14:33:08,434 [    INFO] [10/20] sub-MonkeyN-held-in-minival/sub-MonkeyN-held-in-minival_ses-2020-10-27-Run2_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:08,549 [    INFO] [11/20] sub-MonkeyN-held-in-minival/sub-MonkeyN-held-in-minival_ses-2020-10-20-Run2_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:08,593 [    INFO] [12/20] sub-MonkeyN-held-in-minival/sub-MonkeyN-held-in-minival_ses-2020-10-20-Run1_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:09,092 [    INFO] [13/20] sub-MonkeyN-held-in-minival/sub-MonkeyN-held-in-minival_ses-2020-10-27-Run1_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:09,145 [    INFO] [14/20] sub-MonkeyN-held-in-minival/sub-MonkeyN-held-in-minival_ses-2020-10-19-Run1_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:10,104 [    INFO] [15/20] sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-11-24-Run1_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:10,705 [    INFO] [16/20] sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-11-24-Run2_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:11,134 [    INFO] [17/20] sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-11-19-Run1_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:12,956 [    INFO] [18/20] sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-11-18-Run1_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:13,155 [    INFO] [19/20] sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-10-30-Run1_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:13,351 [    INFO] [20/20] sub-MonkeyN-held-out-calib/sub-MonkeyN-held-out-calib_ses-2020-10-30-Run2_behavior+ecephys.nwb: 7 issues
+2026-12-22 14:33:14,570 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 154
+By severity:
+  WARNING: 134
+  INFO: 20
+By validator:
+  nwbinspector: 134
+  dandi: 20
+By standard:
+  N/A: 134
+  DANDI-LAYOUT: 20
+2026-12-22 14:33:14,571 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.32.46Z-4364.log
+2026-12-22 14:33:15,271 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.33.15Z-10531.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
